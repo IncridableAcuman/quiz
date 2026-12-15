@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Application — Savollar va Ball</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+
+    <!-- START EKRANI -->
+    <section id="start-screen">
+      <div class="icon">🧠</div>
+      <h1>Quiz Application</h1>
+      <p class="subtitle">10 ta savol • Har bir to'g'ri javob = 1 ball<br>Javobni tanlab, <strong>Keyingi</strong> tugmasini bosing.</p>
+      <div class="rules">
+        <p>✅ To'g'ri javob — <span class="green">yashil</span></p>
+        <p>❌ Noto'g'ri javob — <span class="red">qizil</span></p>
+        <p>⭐ Oxirida umumiy ball hisoblanadi</p>
+      </div>
+      <button id="start-btn" class="btn primary">▶️ Quizni boshlash</button>
+    </section>
+
+    <!-- QUIZ EKRANI -->
+    <section id="quiz-screen" class="hidden">
+      <div class="quiz-header">
+        <span id="question-counter">Savol 1 / 10</span>
+        <span id="score-display">⭐ Ball: 0</span>
+      </div>
+
+      <div class="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+
+      <h2 id="question-text">Savol matni</h2>
+      <div id="options" class="options"></div>
+
+      <p id="feedback" class="feedback"></p>
+      <button id="next-btn" class="btn primary hidden">Keyingi ➡️</button>
+    </section>
+
+    <!-- RESULT EKRANI -->
+    <section id="result-screen" class="hidden">
+      <div class="icon" id="result-icon">🏆</div>
+      <h1 id="result-title">Natija</h1>
+      <p id="result-message" class="subtitle"></p>
+
+      <div class="score-box">
+        <p class="score-label">Sizning ballingiz</p>
+        <p id="final-score" class="final-score">0 / 10</p>
+        <p id="final-percent" class="final-percent">0%</p>
+      </div>
+
+      <div class="result-stats">
+        <div class="stat correct-stat">
+          <span class="stat-num" id="correct-count">0</span>
+          <span>To'g'ri</span>
+        </div>
+        <div class="stat wrong-stat">
+          <span class="stat-num" id="wrong-count">0</span>
+          <span>Noto'g'ri</span>
+        </div>
+        <div class="stat grade-stat">
+          <span class="stat-num" id="grade">—</span>
+          <span>Baho</span>
+        </div>
+      </div>
+
+      <button id="restart-btn" class="btn primary">🔄 Qayta boshlash</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
